@@ -13,13 +13,13 @@ $$
 R_B = \frac{\frac{1.44}{fC} - R_A}{2}
 $$
 
-| Note | $R_B$ (nearest standard value) |
-| :---: | :---: |
-| C4 | 27 kΩ |
-| D4 | 24 kΩ |
-| E4 | 21 kΩ |
-| F4 | 20 kΩ |
-| G4 | 18 kΩ |
-| A4 | 15 kΩ |
-| B4 | 14 kΩ |
-| C5 | 13 kΩ |
+| Note | Frequency (nearest whole number) | $R_B$ (nearest standard value) |
+| :---: | :---: | :---: |
+| C4 | 262 Hz | 27 kΩ |
+| D4 | 294 Hz | 24 kΩ |
+| E4 | 330 Hz | 21 kΩ |
+| F4 | 349 Hz | 20 kΩ |
+| G4 | 392 Hz | 18 kΩ |
+| A4 | 440 Hz | 15 kΩ |
+| B4 | 494 Hz | 14 kΩ |
+| C5 | 524 Hz | 13 kΩ |
