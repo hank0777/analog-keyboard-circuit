@@ -1,6 +1,10 @@
-CMPEN 270 Honors Project
+# CMPEN 270 Honors Project
 
+## Description
 
+## Components
+
+## Calculations
 Using the frequency equation for a 555 timer in astable mode:
 
 $$
