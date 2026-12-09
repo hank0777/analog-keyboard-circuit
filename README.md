@@ -17,7 +17,7 @@ $$
 R_B = \frac{\frac{1.44}{fC} - R_A}{2}
 $$
 
-| Note | Frequency (nearest whole number) | $R_B$ value |
+| Note | Frequency (nearest whole number) | $R_B$ value (nearest kΩ) |
 | :---: | :---: | :---: |
 | C4 | 262 Hz | 27 kΩ |
 | D4 | 294 Hz | 24 kΩ |
