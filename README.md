@@ -3,7 +3,7 @@
 ## Description
 An analog keyboard circuit that generates the musical notes in a single-octave C major scale (C4-C5), with each note triggered by its own tactile switch.
 
-### Note:
+### Note
 The 555timer-buttons.asc file contains a schematic for the entire analog keyboard. The 555timer-prototype.asc file was used to test how different resistor values affect the frequency measured in an LTSpice simulation.
 
 ### Demo
